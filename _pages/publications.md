@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 ## In preparation
-* P. Das, [Céline Esser](https://sites.google.com/view/celineesser/home), _Generalized $p$-th variation and wavelets_. Draft available on request.
+* P. Das, [Céline Esser](https://sites.google.com/view/celineesser/home), _Generalized $p$-th variation and wavelets_. [[Preliminary draft]](/files/paperWavelet.pdf).
 
 ## Under submission
 * [R. Cont](http://rama.cont.perso.math.cnrs.fr/), P. Das. _Measuring roughness of a signals_. <a href="https://arxiv.org/abs/2610.05457" target="_blank" rel="noopener noreferrer">ArXiv</a>
