@@ -4,11 +4,25 @@ title: "Talks"
 permalink: /talks/
 author_profile: true
 ---
+1. February 2027 ***Invited talk, Stochastic Finance Seminar, University of Warwick.*** Warwick
+ 
+1. February 2027 ***Invited talk, AMSF (Actuarial Science and Mathematical Finance) seminar.*** Amsterdam
+ 
+1. December 2026 ***Invited talk, SLAM Workshop, University of Liège.*** Liège
+ 
+1. November 2026 ***Invited talk, Berlin Research Seminar Stochastic Analysis and Stochastic Finance, HU Berlin and TU Berlin.*** Berlin
+ 
+1. October 2026 ***Invited talk, TIFR Centre for Applicable Mathematics.*** Bangalore
+
+1. October 2026 ***Invited talk, Indian Statistical Institute.*** Bangalore
+ 
+1. September 2026 ***Invited talk, Mathematical finance and stochastic analysis seminar at York, University of York.*** York
+ 
 1. June 2026 ***Invited talk, Department of Statistics and Operations Research, University of Vienna .*** Vienna
 
-1. May 2026 ***Invited talk, The rough path interest group, The Alan tuning institute.*** London
-   
-1. May 2026 ***Invited talk, Department of Mathematics, Ahoka University.*** India
+1. May 2026 ***Invited talk, The Rough Path Interest Group, The Alan Turing Institute.*** London
+
+1. May 2026 ***Invited talk, Department of Mathematics, Ashoka University.*** India
    
 1. Dec 2025 ***Invited talk, CDT Mathematics of Random Systems Workshop.*** Oxford
 
